@@ -10,4 +10,4 @@ This code review examines the original Travlr Getaways application, developed us
 
 The video establishes the foundation for the software engineering, algorithms and data structures, and database enhancements completed throughout my computer science capstone.
 
-[Watch My Code Review on YouTube](https://youtu.be/rlkNXgiwyUQ){:target="_blank" rel="noopener noreferrer"}
+[Watch My Code Review on YouTube](https://youtu.be/rlkNXgiwyUQ)
