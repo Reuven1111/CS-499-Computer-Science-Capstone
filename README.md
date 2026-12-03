@@ -24,3 +24,16 @@ The enhancement demonstrates full-stack software development, REST API design, a
 - [Download Original Artifact](./travlr-getaways-original.zip)
 - [Download Enhanced Artifact](./travlr-getaways-enhancement-one.zip)
 - [Read Enhancement One Narrative](./enhancement-one-narrative.pdf)
+
+
+## Algorithms and Data Structures
+
+### CS 499 Milestone Three — Treasure Maze
+
+This enhancement expands the original Treasure Maze application by implementing an A* pathfinding algorithm and comparing its performance with the existing deep Q-network (DQN). Both approaches were evaluated across all 50 available starting positions to compare their effectiveness in navigating the maze.
+
+The enhancement demonstrates algorithm design, data structures, artificial intelligence, pathfinding, automated testing, and comparative performance analysis.
+
+- [Download Original Artifact](treasure-maze-original.zip)
+- [Download Enhanced Artifact](treasure-maze-enhancement-two.zip)
+- [Read Enhancement Two Narrative](enhancement-two-narrative.pdf)
