@@ -12,7 +12,7 @@ I've worked alongside my father managing commercial properties at Darn Propertie
 
 ### Collaboration and Communication
 
-Working in commercial property management has given me considerable experience collaborating with people who have different areas of expertise. Recently, what began as a clogged pipe in a coffee shop at my father's commercial plaza led to the discovery of deteriorating cast-iron pipes throughout several restaurant units. My father and I worked together to coordinate the investigation and repairs over the course of about a month.
+Working in commercial property management has given me considerable experience collaborating with people who have different areas of expertise. Recently, what began as a clogged pipe in a coffee shop at my father's commercial plaza led to the discovery of deteriorating cast iron pipes throughout several restaurant units. My father and I worked together to coordinate the investigation and repairs over the course of about a month.
 
 We worked with a drain service specialist, a plumber, an excavation contractor, and several restaurant owners. Camera inspections allowed us to determine which sections of pipe needed to be replaced, while coordinating the repairs required arranging access to occupied units and minimizing disruptions to the tenants' businesses. We also addressed grease trap maintenance with the restaurant owners, replacing one grease trap and establishing regular cleaning schedules to help prevent similar problems. Our contractors needed to understand the technical findings and scope of the repairs, while our tenants were more concerned with scheduling, costs, and how the work would affect their businesses.
 
